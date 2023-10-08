@@ -24,9 +24,5 @@ For example if we run clean on project then will execute mvnd clean instead mvn 
 This option hides or shows plugin nodes in the GMaven tool window. 
 It can be useful in large projects to have fewer elements in the tree and render it faster.
 
-### GMaven registry keys
-For go to registry keys press the shift key twice and input - Registry.
-
-###
 
 
