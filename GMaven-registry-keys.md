@@ -8,7 +8,7 @@ Default values: 'clean,validate,compile,test,package,verify,install,deploy,site'
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/cbdc686f-4e13-48bb-8cd9-39197ec47a8a)  
 The value may contain spaces, for example - 'clean package,test,install'.   
 Then, with one click, several tasks will be completed at once. 
-In this example GMaven tool window will contain three lifecycle nodes: clean package,test,install.  
+In this example GMaven tool window will contain three lifecycle nodes: 'clean package','test','install'.  
 And click on node - 'clean package' performs two tasks at once clean and package.  
 
 ### gmaven.bundled.wrapper.version
