@@ -1,4 +1,4 @@
-## GMaven project settings
+### GMaven project settings
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/0b4b0b21-e0f0-49b2-92e0-ac9e775a4ce1)
 
 ### Non-recursive
@@ -23,5 +23,10 @@ For example if we run clean on project then will execute mvnd clean instead mvn 
 ### Show plugin nodes in Build tool window
 This option hides or shows plugin nodes in the GMaven tool window. 
 It can be useful in large projects to have fewer elements in the tree and render it faster.
+
+### GMaven registry keys
+For go to registry keys press the shift key twice and input - Registry.
+
+###
 
 
