@@ -12,12 +12,12 @@ If run task 'compile' for 'web' module there will be an error - 'Could not resol
 This option resolve with problem. And running a task to compile for 'web' module will compile modules 'core' and 'web'.
 
 ### Create separate modules for production and test roots
-Creates separate modules in IDEA for src/main and for src/test.
+Creates separate modules in IDEA for src/main and for src/test.   
 Can be useful when tests use a different version of the JDK.
 
 ### Delegate tasks execution to Maven Daemon
-Performs tasks in IDEA terminal use mvnd command. 
-For example if we run clean on project then will execute mvnd clean instead mvn clean.
+Performs tasks in IDEA terminal use mvnd command.  
+For example if we run clean on project then will execute mvnd clean instead mvn clean.   
 [https://github.com/apache/maven-mvnd/#readme](https://github.com/apache/maven-mvnd/#readme)
 
 ### Show plugin nodes in Build tool window
