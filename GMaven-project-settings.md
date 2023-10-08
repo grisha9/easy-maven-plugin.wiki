@@ -19,7 +19,7 @@ Can be useful when tests use a different version of the JDK.
 ### Delegate tasks execution to Maven Daemon
 Performs tasks in IDEA terminal use mvnd command.  
 For example if we run clean on project then will execute 'mvnd clean' instead 'mvn clean'.   
-Mvnd must be installed!    
+Mvnd must be installed and Terminal and Shell Script plugins should be enabled!     
 [https://github.com/apache/maven-mvnd/#readme](https://github.com/apache/maven-mvnd/#readme)
 
 ### Show plugin nodes in Build tool window
