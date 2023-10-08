@@ -9,7 +9,8 @@ Also build projects that required by task execution.
 For example, we have a parent project: 'parent-project' and two of its modules - 'core' and 'web'.  
 And 'web' module requires 'core' module to assembly.  
 If run task 'compile' for 'web' module there will be an error - 'Could not resolve dependencies - core.jar' (In bundled Maven-plugin).  
-This option resolve with problem. And running a task to compile for 'web' module will compile modules 'core' and 'web'.  
+This option resolve with problem. And running a task to compile for 'web' module will compile modules 'core' and 'web'.   
+But it takes a little extra time to computation. 
 
 ### Create separate modules for production and test roots
 Creates separate modules in IDEA for src/main and for src/test.   
