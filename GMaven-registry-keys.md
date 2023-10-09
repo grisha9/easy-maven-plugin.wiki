@@ -9,7 +9,8 @@ Default values: 'clean,validate,compile,test,package,verify,install,deploy,site'
 The value may contain spaces, for example - 'clean package,test,install'.   
 Then, with one click, several tasks will be completed at once. 
 In this example GMaven tool window will contain three lifecycle nodes: 'clean package','test','install'.  
-And click on node - 'clean package' performs two tasks at once clean and package.  
+And click on node - 'clean package' performs two tasks at once clean and package.   
+Need re-import. 
 
 ### gmaven.bundled.wrapper.version
 The default version of maven that will be downloaded (https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven) and used as default if no others are found.
