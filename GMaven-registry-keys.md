@@ -26,7 +26,7 @@ Maven daemon terminal command: - mvnd by default.
 For remote debug maven process. (Only for development).
 
 ### gmaven.gutter.annotation
-Disable/Enable gutter icon for navigation to parent/module/dependency management (The setting can be disabled to improve performance)
+Disable/Enable gutter icon for navigation to parent/module/dependency management.
 Maven bundled plugin should be disabled - so that the values do not intersect (If setting enabled).
 Maven bundled gutter icons do not always work correctly because require that the project be imported by Maven bundled plugin.
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/5869c910-07fa-46c4-ad80-066b3de3eb60)
