@@ -25,6 +25,12 @@ Maven daemon terminal command: - mvnd by default.
 ### gmaven.server.debug
 For remote debug maven process. (Only for development).
 
+### gmaven.gutter.annotation
+Disable/Enable gutter icon for navigation to parent/module/dependency management (The setting can be disabled to improve performance)
+Maven bundled plugin should be disabled. So that the values do not intersect (If setting enabled).
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/5869c910-07fa-46c4-ad80-066b3de3eb60)
+
+
 ### GMAVEN.system.in.process
 Do not change! This the system variable IDEA External System.
 
