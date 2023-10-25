@@ -33,7 +33,7 @@ Maven bundled gutter icons do not always work correctly because require that the
 
 
 ### GMAVEN.system.in.process
-Do not change! This the system variable IDEA External System.
+Do not change! This is the system variable IDEA External System.
 
 
   
