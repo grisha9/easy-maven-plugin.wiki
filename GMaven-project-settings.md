@@ -26,5 +26,9 @@ Mvnd must be installed and Terminal and Shell Script plugins should be enabled!
 This option hides or shows plugin nodes in the GMaven tool window. 
 It can be useful in large projects to have fewer elements in the tree and render it faster.
 
+### Update Snapshot mode
+Snapshot mode settings are placed on the GMaven-tool panel for quick access
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/e610a958-d079-4225-aa5b-ad28c66317a8)
+
 
 
