@@ -31,6 +31,7 @@ Snapshot mode settings are placed on the GMaven-tool panel for quick access
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/e610a958-d079-4225-aa5b-ad28c66317a8)
 
 It has three modes:
+
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/5b113773-67e4-406d-b9e4-ceadf4a02292)
 Default mode. No additional args in command line.
 
