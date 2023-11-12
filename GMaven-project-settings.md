@@ -30,5 +30,21 @@ It can be useful in large projects to have fewer elements in the tree and render
 Snapshot mode settings are placed on the GMaven-tool panel for quick access
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/e610a958-d079-4225-aa5b-ad28c66317a8)
 
+It has three modes:
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/5b113773-67e4-406d-b9e4-ceadf4a02292)
+Default mode. No additional args in command line.
+
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/65129d91-27a3-4020-9422-56f5aa736fdd)
+Suppress SNAPSHOT updates. Added -nsu arg to command line. For best performance. No network query to check new snapshot version.
+
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/d466613a-cb60-428a-80b7-b38e0901e080)
+Forces a check for missing releases and updated snapshots on remote repositories. Added -U arg to command line.
+
+
+
+
+
+
+
 
 
