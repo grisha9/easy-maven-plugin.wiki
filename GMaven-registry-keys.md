@@ -31,6 +31,8 @@ Maven bundled plugin should be disabled - so that the values do not intersect (I
 Maven bundled gutter icons do not always work correctly because require that the project be imported by Maven bundled plugin.
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/5869c910-07fa-46c4-ad80-066b3de3eb60)
 
+### gmaven.subtask.args
+Additional arguments for sub-task execution. Default values: '-am -amd' for resolving others maven sub-modules.
 
 ### GMAVEN.system.in.process
 Do not change! This is the system variable IDEA External System.
