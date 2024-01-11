@@ -1,2 +1,3 @@
 1) Reload GMaven Project With Plugins  
-GMaven by default not resolve plugins when importing project. Because it takes extra time and, as a rule, the plugins are already in the local repository or they are resolved when executing tasks. But if you need to force plugins to be allowed so that they also appear in the build tool window, then there is a special action
+GMaven by default not resolve plugins when importing project. Because it takes extra time and, as a rule, the plugins are already exists in the local repository or they are resolved when executing tasks. But if you need to resolved plugins manually so that they also appear in the build tool window, then there is a special action.   
+Right click on project or module node -> Reload GMaven Project With Plugins
