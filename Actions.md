@@ -12,4 +12,5 @@ Right click on project or profile node -> Reset Profile State To Default
 
 ### GMaven ignore project  
 Ignore a project with its sub-projects. Default platform action in GMaven build tool window ignore only current project without its sub-projects(if it exists).  
-Right click on project build file(usually pom.xml) -> GMaven: Ignore Project
+Right click on project build file(usually pom.xml) -> GMaven: Ignore Project  
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/7efd714a-3089-440a-bbc4-f766f7241247)
