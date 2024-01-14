@@ -7,6 +7,8 @@ Right click on project or module node -> Reload GMaven Project With Plugins
 ### Reset profile state to default  
 Reset profile state to default as when opening the project for the first time.
 Right click on project or profile node -> Reset Profile State To Default  
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/934a20be-e9b2-4b99-b807-9c0bb46d4e7b)
+
 
 ### GMaven ignore project  
 Ignore a project with its sub-projects. Default platform action in GMaven build tool window ignore only current project without its sub-projects(if it exists).  
