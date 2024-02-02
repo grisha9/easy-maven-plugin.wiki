@@ -34,6 +34,9 @@ Maven bundled gutter icons do not always work correctly because require that the
 ### gmaven.subtask.args
 Additional arguments for sub-task execution. Default values: '-am -amd' for resolving others maven sub-modules.
 
+### gmaven.fast.open.project
+Fast open an existing project. Allows you to start working on a project before all dependencies have been resolved.  
+
 ### GMAVEN.system.in.process
 Do not change! This is the system variable IDEA External System.
 
