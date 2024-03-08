@@ -22,7 +22,7 @@ Right click on project build file(usually pom.xml) -> GMaven: Show Effective POM
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/36ddc0c4-3e93-4c76-b91f-cc3ff660968a)
 
 
-### Search by artifact id from dependencyManagement and pluginManagement sections
+### Search by artifactId from dependencyManagement and pluginManagement sections
 Opening search dialog for selected artifactId after click on search icon.  
 (Bundled maven plugin should be disabled that feature not intersected)   
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/009f432b-5b47-4488-af59-c9a84b7773c1)
