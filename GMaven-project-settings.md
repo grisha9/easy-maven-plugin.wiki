@@ -41,6 +41,11 @@ Suppress SNAPSHOT updates. Added -nsu arg to command line. For best performance.
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/d466613a-cb60-428a-80b7-b38e0901e080)
 Forces a check for missing releases and updated snapshots on remote repositories. Added -U arg to command line.
 
+### Check sources
+Checking sources files in local repository when the project is reloading. Additional operation to check a file '-sources.jar'on disk. May take a little extra time. If setting enabled and file exists then will be added to IDEA project structure as path of sources for dependency.
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/dc3f07ed-e14f-48dc-8392-ed51d67bec9b)
+
+
 
 
 
