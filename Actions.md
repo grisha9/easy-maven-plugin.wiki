@@ -6,7 +6,7 @@ Right click on project or module node -> Reload GMaven Project With Plugins
 
 ### Download all sources
 Right click on project node -> Reload GMaven Project With Sources. All dependencies will be downloaded and the project will be reloaded.
-This action automatically enable setting - [check sources] for adding sources.jar to IDEA project structure.
+This action automatically enable setting - [check sources](https://github.com/grisha9/gmaven-plugin/wiki/GMaven-project-settings#check-sources) for adding sources.jar to IDEA project structure.
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/6de0b767-e83a-49ed-be78-d8215a40571b)
 
 
