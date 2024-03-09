@@ -43,7 +43,7 @@ Forces a check for missing releases and updated snapshots on remote repositories
 
 
 ### Check sources
-Checking sources files in local repository when the project is reloading. Additional operation to check a file '-sources.jar' on disk. May take a little extra time. If setting enabled and sources file exists then will be added to IDEA project structure as path of sources for dependency. Automatically enabled when the action starts - [downloading all sources] 
+Checking sources files in local repository when the project is reloading. Additional operation to check a file '-sources.jar' on disk. May take a little extra time. If setting enabled and sources file exists then will be added to IDEA project structure as path of sources for dependency. Automatically enabled when the action starts - [downloading all sources](https://github.com/grisha9/gmaven-plugin/wiki/Actions#download-all-sources) 
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/dc3f07ed-e14f-48dc-8392-ed51d67bec9b)
 
 
