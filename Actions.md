@@ -4,6 +4,12 @@ Right click on project or module node -> Reload GMaven Project With Plugins
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/767b070a-3ff6-438c-8f27-eac2484a90f9)
 
 
+### Download all sources
+Right click on project node -> Reload GMaven Project With Sources. All dependencies will be downloaded and the project will be reloaded.
+This action automatically enable setting - [check sources] for adding sources.jar to IDEA project structure.
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/6de0b767-e83a-49ed-be78-d8215a40571b)
+
+
 ### Reset profile state to default  
 Reset profile state to default as when opening the project for the first time.
 Right click on project or profile node -> Reset Profile State To Default  
