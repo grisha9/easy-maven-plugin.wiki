@@ -37,6 +37,9 @@ Additional arguments for sub-task execution. Default values: '-am -amd' for reso
 ### gmaven.fast.open.project
 Fast open an existing project. Allows you to start working on a project before all dependencies have been resolved.  
 
+### gmaven.search.artifact.maven.central
+Disable artifacts search in https://search.maven.org/solrsearch/ because it is required internet connection and can be slow. If disabled, the search will work on artifacts from the <dependencyManagement> block and in all project structure.  
+
 ### GMAVEN.system.in.process
 Do not change! This is the system variable IDEA External System.
 
