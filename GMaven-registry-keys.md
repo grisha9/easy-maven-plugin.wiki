@@ -40,6 +40,10 @@ Fast open an existing project. Allows you to start working on a project before a
 ### gmaven.search.artifact.maven.central
 Disable artifacts search in https://search.maven.org/solrsearch/ because it is required internet connection and can be slow. If disabled, the search will work on artifacts from the 'dependencyManagement' block and in all project structure.  
 
+### gmaven.not.change.java.compiler
+Not change IDEA settings in: 'File | Settings | Build, Execution, Deployment | Compiler | Java Compiler' for import process.
+This allows you to configure the IDE compiler manually. Otherwise, the settings will be updated every time you import a project.
+
 ### GMAVEN.system.in.process
 Do not change! This is the system variable IDEA External System.
 
