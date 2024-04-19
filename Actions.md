@@ -17,9 +17,10 @@ Right click on project or profile node -> Reset Profile State To Default
 
 
 ### Show all phases
-Show all maven phases with ability grouping it by lifecycle. For grouping: GMaven tool window -> options -> Group Tasks
-Right click on project node -> Show All Phases
-![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/e2b0425d-b062-40ca-b4a1-d7daedfcf6de)
+Show all maven phases with ability grouping it by lifecycle. For grouping: GMaven tool window -> options -> Group Tasks.  
+Right click on project node -> Show All Phases  
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/e2b0425d-b062-40ca-b4a1-d7daedfcf6de) 
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/bf0c98bb-7125-4ea6-b9fb-98a269e61567)
    
 
 ### Ignore project  
