@@ -49,6 +49,7 @@ New integration with maven model reader plugin via file. Enabled by default sinc
 
 ### gmaven.process.jsonPrettyPrinting
 Maven model reader plugin - set json pretty printing format for resulting project model gmaven file - .gmaven.pom.json   
+jsonPrettyPrinting disabled by default for performance.     
 
 ### gmaven.process.remove.result.file
 By default after project sync resulting project model gmaven file - ".gmaven.pom.json" will be removed (Default path is root target directory or project root if target folder not exist). Disable it for not removing.  
