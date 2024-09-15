@@ -51,7 +51,7 @@ New integration with maven model reader plugin via file. Enabled by default sinc
 Maven model reader plugin - set json pretty printing format for resulting project model gmaven file - .gmaven.pom.json   
 
 ### gmaven.process.remove.result.file
-By default after project sync resulting project model gmaven file - .gmaven.pom.json will be removed. Disable it for not removing.  
+By default after project sync resulting project model gmaven file - ".gmaven.pom.json" will be removed (Default path is root target directory or project root if target folder not exist). Disable it for not removing.  
 
 ### GMAVEN.system.in.process
 Do not change! This is the system variable IDEA External System.
