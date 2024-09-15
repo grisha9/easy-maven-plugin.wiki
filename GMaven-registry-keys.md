@@ -42,7 +42,16 @@ Disable artifacts search in https://search.maven.org/solrsearch/ because it is r
 
 ### gmaven.not.change.java.compiler
 Not change IDEA settings in: 'File | Settings | Build, Execution, Deployment | Compiler | Java Compiler' for import process.
-This allows you to configure the IDE compiler manually. Otherwise, the settings will be updated every time you import a project.
+This allows you to configure the IDE compiler manually. Otherwise, the settings will be updated every time you import a project.  
+
+### gmaven.server.new
+New integration with maven model reader plugin via file. Enabled by default since 242.1 GMaven version. This will allow us to greatly simplify integration with the Maven daemon (MVND) and WSL in the future. Disable it to return to old integration.  
+
+### gmaven.process.jsonPrettyPrinting
+Maven model reader plugin - set json pretty printing format for resulting project model gmaven file - .gmaven.pom.json   
+
+### gmaven.process.remove.result.file
+By default after project sync resulting project model gmaven file - .gmaven.pom.json will be removed. Disable it for not removing.  
 
 ### GMAVEN.system.in.process
 Do not change! This is the system variable IDEA External System.
