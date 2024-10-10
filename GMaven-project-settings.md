@@ -52,6 +52,12 @@ Often you just need to open a project without loading dependencies. This mode al
 ![image](https://github.com/user-attachments/assets/27571324-8198-49e7-ba72-cc88c8cd91a9)   
 
 
+### Maven Daemon full support
+You can select maven daemon as maven home. As a result, project synchronization and other maven tasks will be executed through mvnd. This can improve the performance of maven tasks. You will also need to specify the full path to the mvnd distribution. For example set path: "/home/Grigoriy.Myasoedov/.sdkman/candidates/mvnd/1.0.2" as in screenshot. This path should contain bin sub-folder with mwnd execution files.   
+![image](https://github.com/user-attachments/assets/4aa9a044-053e-46e6-b189-175d6150c3c5)  
+
+
+
 
 
 
