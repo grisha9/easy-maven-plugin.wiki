@@ -47,6 +47,12 @@ Checking sources files in local repository when the project is reloading. Additi
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/dc3f07ed-e14f-48dc-8392-ed51d67bec9b)
 
 
+### Readonly mode
+Often you just need to open a project without loading dependencies. This mode allows you to do this. It can also be enabled in the tool window. In this mode, all modules and source roots are recognized and, therefore, navigation through project classes works correctly.As a result, you can work with the project more comfortable than in trust mode and not fill your disk with unnecessary dependencies.   
+![image](https://github.com/user-attachments/assets/27571324-8198-49e7-ba72-cc88c8cd91a9)   
+
+
+
 
 
 
