@@ -57,7 +57,9 @@ You can select maven daemon as maven home. As a result, project synchronization 
 ![image](https://github.com/user-attachments/assets/4aa9a044-053e-46e6-b189-175d6150c3c5)  
 
 ### WSL Support (Wondows users only)   
-Use WSL path for project - run Maven tasks on Linux. Otherwise, if disabled then Maven will be running on Windows with paths like : '\\wsl$\Ubuntu\home\user\project'
+![image](https://github.com/user-attachments/assets/1af895a2-8e07-421a-82bc-9af8d17f2797)   
+
+Use WSL path for project - run Maven tasks on Linux. Otherwise, if disabled then Maven will be running on Windows with paths like : '\\wsl$\Ubuntu\home\user\project'. 
 
 
 
