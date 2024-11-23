@@ -56,6 +56,9 @@ Often you just need to open a project without loading dependencies. This mode al
 You can select maven daemon as maven home. As a result, project synchronization and other maven tasks will be executed through mvnd. This can improve the performance of maven tasks. You will also need to specify the full path to the mvnd distribution. For example set path: "/home/Grigoriy.Myasoedov/.sdkman/candidates/mvnd/1.0.2" as in screenshot. This path should contain bin sub-folder with mwnd execution files.   
 ![image](https://github.com/user-attachments/assets/4aa9a044-053e-46e6-b189-175d6150c3c5)  
 
+### WSL Support (Wondows users only)   
+Use WSL path for project - run Maven tasks on Linux. Otherwise, if disabled then Maven will be running on Windows with paths like : '\\wsl$\Ubuntu\home\user\project'
+
 
 
 
