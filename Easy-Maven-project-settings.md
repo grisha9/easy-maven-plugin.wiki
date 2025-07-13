@@ -62,8 +62,9 @@ You can select maven daemon as maven home. As a result, project synchronization 
 Use WSL path for project - run Maven tasks on Linux. Otherwise, if disabled then Maven will be running on Windows with paths like : '\\wsl$\Ubuntu\home\user\project'. 
 
 ### Additional import Maven args.  
-<img width="786" height="140" alt="image" src="https://github.com/user-attachments/assets/8404df98-4e2c-46dc-896b-cde45cdcd7f3" />  
-Allows you to set additional Maven parameters for import. 
+<img width="786" height="140" alt="image" src="https://github.com/user-attachments/assets/8404df98-4e2c-46dc-896b-cde45cdcd7f3" />   
+
+Allows you to set additional Maven parameters for import.  
 
 
 
