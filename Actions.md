@@ -39,7 +39,14 @@ Right click on project build file(usually pom.xml) -> GMaven: Show Effective POM
 Opening search dialog for selected artifactId after click on search icon.  
 (Bundled maven plugin should be disabled that feature not intersected)   
 ![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/009f432b-5b47-4488-af59-c9a84b7773c1)
-![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/7ecec088-9f87-484d-910d-125a4032314c)
+![image](https://github.com/grisha9/gmaven-plugin/assets/8025831/7ecec088-9f87-484d-910d-125a4032314c)   
+
+
+### Link/Unlink Maven or Easy-Maven   
+
+https://github.com/user-attachments/assets/a1dd3abf-627e-4b03-a9ae-155ce184048f     
+
+
 
 
 
